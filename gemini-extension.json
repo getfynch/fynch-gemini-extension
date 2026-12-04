@@ -1,0 +1,15 @@
+{
+  "name": "fynch",
+  "version": "1.1.0",
+  "description": "Live SEO, AEO & local visibility audits, JSON-LD and llms.txt fixes, Brand Voice guidelines, verified links, anti-slop copy grading, and AI analytics.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "fynch": {
+      "description": "Fynch Remote MCP Server (Streamable HTTP + OAuth 2.1)",
+      "httpUrl": "https://mcp.getfynch.com/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}
